@@ -1,8 +1,6 @@
-# Hi, ich bin Mikail 👋
+# Servus! Ich bin Mikail 👋
 
-Frontend Developer aus Mannheim. Ich baue Oberflächen, die gut aussehen, sich gut anfühlen und auf jedem Gerät funktionieren.
-
-Seit vier Jahren arbeite ich mit **TypeScript** und **Vue.js**. Am liebsten sitze ich genau da, wo Design und Code aufeinandertreffen.
+Seit vier Jahren arbeite ich mit **TypeScript** und **Vue.js** und sitze am liebsten genau da, wo Design und Code aufeinandertreffen.❤️‍🔥
 
 ## Woran ich zuletzt gearbeitet habe
 
@@ -19,13 +17,6 @@ Ein Vorher-nachher-Beispiel findest du in meinem Portfolio: **[mikailsayan.githu
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-
-## Wie ich arbeite
-
-- Ich spreche gern mit Designern und Entwicklern, bevor ich eine Zeile Code schreibe.
-- Ich frage lieber einmal zu viel nach, als später etwas umzubauen.
-- Ich lerne schnell, und wenn ich etwas nicht weiß, finde ich es heraus.
-- Responsive Design gehört für mich zu jeder Komponente dazu, nicht erst zum Schluss.
 
 ## Kontakt
 
