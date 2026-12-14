@@ -4,7 +4,7 @@ Seit vier Jahren arbeite ich mit **TypeScript** und **Vue.js** und sitze am lieb
 
 ## Woran ich zuletzt gearbeitet habe
 
-Bei meinem letzten Arbeitgeber habe ich ein **Figma Design System** für das ganze Unternehmen aufgebaut und unsere Software darauf komplett neu gestaltet. Das Ergebnis: weniger Fehlermeldungen und Kunden, die die neue Oberfläche einfach lieber mochten.
+Bei meinem letzten Arbeitgeber habe ich ein **Figma Design System** für das ganze Unternehmen aufgebaut und unsere Software darauf komplett neu gestaltet. Das Ergebnis: Ein moderne Software, ansprechendes Design, weniger Fehlermeldungen und Kunden, die die neue Oberfläche einfach lieber mochten.
 
 Ein Vorher-nachher-Beispiel findest du in meinem Portfolio: **[mikailsayan.github.io](https://mikailsayan.github.io)**
 
